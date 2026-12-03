@@ -1,7 +1,7 @@
 # SDL.txt — Sus Domain List
-# Updated: 2026-11-09
+# Updated: 2026-12-03
 # Format: apex domains only
-# Total entries: 59
+# Total entries: 69
 069340.ru
 92493306.online
 aaemturbine.ru
@@ -13,6 +13,7 @@ asp-26.ru
 asbgrupp.com
 auto-kontinent.shop
 aktant-stroy.ru
+autoprofit.group
 b2bmarketsearch.ru
 betboomgroup.ru
 capitalstroygroup.com
@@ -26,6 +27,7 @@ gpl-aero.ru
 gruzshinopt.ru
 hepsor.net
 koronasklad.ru
+kvsstroy.ru
 lenk-tech.ru
 marketsb2c.ru
 maxsidom.ru
@@ -38,26 +40,34 @@ neftmarket.com
 neo-pharma.ru
 omega-v.ru
 pro-agrotorg.ru
+promresursgroup.ru
 romion.ru
 romiongroup.com
 romiongroup.ru
 romiongrup.com
 rum-energo.ru
+rusacquaculture.ru
 servis-hotels.ru
 sinarastroy.ru
 sinarastroygroup.ru
 sk-autodor.ru
+starband.ru
 steelmir.ru
 stroy-ver.ru
+stroyenergogroup.ru
 talan.spb.ru
 techlenkom.ru
+tehrepair.ru
 unix-solution.ru
+vektor-pharma.ru
 velesstoygroup.ru
 velesstroygroup.ru
 vseinsstumenti.ru
 vyalkov-trade.ru
 whereforeone.ru
+yashma-company.ru
 zakupki-market.ru
 zernoefir.ru
+zernovoi-export.ru
 zikgb.ru
 талан.спб.рф
